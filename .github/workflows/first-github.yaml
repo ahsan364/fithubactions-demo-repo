@@ -1,0 +1,21 @@
+
+
+
+name: MY GITHUB WORKFLOW
+
+on:
+  push:
+    branches:
+      - main
+
+env:
+  PROJECT_NAME: githubactions-demo
+  COURSE: LLmops-by-ai-learning
+jobs:
+  myexamplejob:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "CHECKOUT THE REPO"
+      - name: Checkout Repo
+        uses: actions/checkout@v4
+      - run: echo " this is the env  ${{ env.PROJECT_NAME }} and ${{ env.COURSE  }}"
